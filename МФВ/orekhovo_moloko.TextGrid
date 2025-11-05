@@ -1,0 +1,190 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0.0
+xmax = 2.79333
+tiers? <exists>
+size = 3
+item []:
+	item [1]:
+		class = "IntervalTier"
+		name = "sound"
+		xmin = 0.0
+		xmax = 2.79333
+		intervals: size = 21
+			intervals [1]:
+				xmin = 0.0
+				xmax = 0.89614
+				text = ""
+			intervals [2]:
+				xmin = 0.89614
+				xmax = 1.01075
+				text = "j"
+			intervals [3]:
+				xmin = 1.01075
+				xmax = 1.07132
+				text = "a"
+			intervals [4]:
+				xmin = 1.07132
+				xmax = 1.15969
+				text = "v"
+			intervals [5]:
+				xmin = 1.15969
+				xmax = 1.24469
+				text = "ɨ"
+			intervals [6]:
+				xmin = 1.24469
+				xmax = 1.34912
+				text = "p"
+			intervals [7]:
+				xmin = 1.34912
+				xmax = 1.38041
+				text = "j"
+			intervals [8]:
+				xmin = 1.38041
+				xmax = 1.43681
+				text = "u"
+			intervals [9]:
+				xmin = 1.43681
+				xmax = 1.51835
+				text = "m"
+			intervals [10]:
+				xmin = 1.51835
+				xmax = 1.5622
+				text = "a"
+			intervals [11]:
+				xmin = 1.5622
+				xmax = 1.63393
+				text = "l"
+			intervals [12]:
+				xmin = 1.63393
+				xmax = 1.69909
+				text = "a"
+			intervals [13]:
+				xmin = 1.69909
+				xmax = 1.82708
+				text = "k"
+			intervals [14]:
+				xmin = 1.82708
+				xmax = 1.91355
+				text = "o"
+			intervals [15]:
+				xmin = 1.91355
+				xmax = 2.00549
+				text = "z"
+			intervals [16]:
+				xmin = 2.00549
+				xmax = 2.14321
+				text = "a"
+			intervals [17]:
+				xmin = 2.14321
+				xmax = 2.20544
+				text = "f"
+			intervals [18]:
+				xmin = 2.20544
+				xmax = 2.30016
+				text = "t"
+			intervals [19]:
+				xmin = 2.30016
+				xmax = 2.35631
+				text = "r"
+			intervals [20]:
+				xmin = 2.35631
+				xmax = 2.48965
+				text = "a"
+			intervals [21]:
+				xmin = 2.48965
+				xmax = 2.79333
+				text = ""
+	item [2]:
+		class = "IntervalTier"
+		name = "syllable"
+		xmin = 0.0
+		xmax = 2.79333
+		intervals: size = 10
+			intervals [1]:
+				xmin = 0.0
+				xmax = 0.89614
+				text = ""
+			intervals [2]:
+				xmin = 0.89614
+				xmax = 1.07132
+				text = "ja"
+			intervals [3]:
+				xmin = 1.07132
+				xmax = 1.24469
+				text = "vɨ"
+			intervals [4]:
+				xmin = 1.24469
+				xmax = 1.43681
+				text = "pju"
+			intervals [5]:
+				xmin = 1.43681
+				xmax = 1.5622
+				text = "ma"
+			intervals [6]:
+				xmin = 1.5622
+				xmax = 1.69909
+				text = "la"
+			intervals [7]:
+				xmin = 1.69909
+				xmax = 1.91355
+				text = "ko"
+			intervals [8]:
+				xmin = 1.91355
+				xmax = 2.20544
+				text = "zaf"
+			intervals [9]:
+				xmin = 2.20544
+				xmax = 2.48965
+				text = "tra"
+			intervals [10]:
+				xmin = 2.48965
+				xmax = 2.79333
+				text = ""
+	item [3]:
+		class = "IntervalTier"
+		name = "marks"
+		xmin = 0.0
+		xmax = 2.79333
+		intervals: size = 10
+			intervals [1]:
+				xmin = 0.0
+				xmax = 0.89614
+				text = ""
+			intervals [2]:
+				xmin = 0.89614
+				xmax = 1.07132
+				text = "S+BGN | σ=CV | O=S | C=∅"
+			intervals [3]:
+				xmin = 1.07132
+				xmax = 1.24469
+				text = "S+MID | σ=CV | O=H | C=∅"
+			intervals [4]:
+				xmin = 1.24469
+				xmax = 1.43681
+				text = "AS+MID-1 | σ=CCV | O=SS | C=∅"
+			intervals [5]:
+				xmin = 1.43681
+				xmax = 1.5622
+				text = "BS+MID+2 | σ=CV | O=H | C=∅"
+			intervals [6]:
+				xmin = 1.5622
+				xmax = 1.69909
+				text = "BS+MID+1 | σ=CV | O=H | C=∅"
+			intervals [7]:
+				xmin = 1.69909
+				xmax = 1.91355
+				text = "S+MID | σ=CV | O=H | C=∅"
+			intervals [8]:
+				xmin = 1.91355
+				xmax = 2.20544
+				text = "N+MID | σ=CVC | O=H | C=H"
+			intervals [9]:
+				xmin = 2.20544
+				xmax = 2.48965
+				text = "AN+END-1 | σ=CCV | O=HH | C=∅"
+			intervals [10]:
+				xmin = 2.48965
+				xmax = 2.79333
+				text = ""
